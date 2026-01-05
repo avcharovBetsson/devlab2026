@@ -1,0 +1,17 @@
+{
+  "name": "slidev-theme-devlab2026",
+  "version": "1.0.0",
+  "engines": {
+    "slidev": ">=0.49.0"
+  },
+  "slidev": {
+    "colorSchema": "dark",
+    "defaults": {
+      "fonts": {
+        "sans": "Inter",
+        "mono": "Fira Code"
+      },
+      "transition": "fade-out"
+    }
+  }
+}
